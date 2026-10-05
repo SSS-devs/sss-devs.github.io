@@ -11,7 +11,7 @@
 # -----------------
 en: &DEFAULT_EN
   header:
-    title: Welcome to Smart & Secure Solutions
+    title: Welcome to Smart Secure Solutions
     carousel:
       - text: Delivering enterprise-grade solutions
         button: Tell Me More
@@ -28,7 +28,7 @@ en: &DEFAULT_EN
 
   about:
     title: "About Us"
-    text: "SMART & SECURE SOLUTIONS"
+    text: "SMART SECURE SOLUTIONS"
     body: |
           We're based out of Paramaribo, Suriname and formed the company with the simple purpose to fill a specific void in the market and deliver value to our customers.
 
